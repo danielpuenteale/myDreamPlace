@@ -6,10 +6,11 @@
 }
 
 body {
-  margin: 0 auto;
   background-color: #fff;
   font-family: "SF Pro Display", "Inter", sans-serif;
   width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px; /* margen de 100px a izquierda y derecha -> contenido de 1240px */
 }
 
 /* =========================================
@@ -20,10 +21,9 @@ nav {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  max-width: 1440px;
   height: 68px;
-  margin: 0 auto;
-  padding: 0 100px;
+  margin: 0;
+  padding: 0;
 }
 
 /* Logo */
@@ -44,9 +44,7 @@ nav {
 
 .imgAvion_mdp p {
   margin: 0;
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 500;
-  font-style: normal;
   font-size: 18px;
   line-height: 100%;
   letter-spacing: 0.02em;
@@ -80,12 +78,14 @@ nav {
 
 .register,
 .signin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   height: 40px;
   padding: 10px 18px;
   border-radius: 6px;
   font-size: 14px;
   cursor: pointer;
-  list-style: none;
   text-decoration: none;
 }
 
@@ -104,26 +104,138 @@ nav {
 }
 
 /* =========================================
-   3. MAIN (Contenido Principal)
+   3. MAIN (Contenido principal)
    ========================================= */
 
-/* Banner Principal */
-.img_grande_main {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+/* Hero: banner + texto + buscador */
+.hero {
+  position: relative;
   width: 100%;
-  max-width: 1240px;
   height: 500px;
-  margin: 12px auto 0;
-  border-radius: 10px;
-  overflow: hidden;
+  margin: 12px 0 0;
 }
 
-.img_grande_main img {
+.img_grande_main {
   width: 100%;
   height: 100%;
+  border-radius: 10px;
   object-fit: cover;
+}
+
+/* Capa oscura suave para que el texto blanco se lea bien */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+.hero_texto {
+  position: absolute;
+  top: 190px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  text-align: center;
+  color: #fff;
+}
+
+.hero_texto h1 {
+  margin: 0 0 24px;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 120%;
+}
+
+.hero_texto p {
+  margin: 0;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 145%;
+}
+
+/* Buscador (la mitad inferior sobresale del banner) */
+.buscador {
+  position: absolute;
+  left: 50%;
+  bottom: -32px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 1048px;
+  height: 64px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 14px;
+  background: #f0f0f0;
+  border-radius: 6px;
+  cursor: text;
+}
+
+.campo_destino {
+  width: 266px;
+}
+
+.campo_fecha {
+  width: 173px;
+}
+
+.campo_guests {
+  width: 215px;
+}
+
+.campo svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #4b5563;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.campo input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.campo input::placeholder {
+  color: #4b5563;
+}
+
+.btn_search {
+  flex: 1;
+  height: 44px;
+  border: none;
+  border-radius: 6px;
+  background: #2d7ff0;
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn_search:hover {
+  background: #1f6bd6;
 }
 
 /* Aviso COVID */
@@ -131,8 +243,7 @@ nav {
   background-color: #fcefca;
   height: 72px;
   width: 100%;
-  max-width: 1240px;
-  margin: 82px auto 50px;
+  margin: 82px 0 50px;
   display: flex;
   align-items: center;
   border-radius: 8px;
@@ -151,34 +262,30 @@ nav {
 
 /* Sección 1: Enjoy your dream vacation */
 .primer_h1 {
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 600;
-  font-style: normal;
   font-size: 28px;
   line-height: 100%;
-  letter-spacing: 0;
-  display: flex;
-  justify-content: left;
-  margin-left: 100px;
+  margin: 0 0 16px;
 }
 
 .primera_p {
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 400;
-  font-style: normal;
   font-size: 16px;
   line-height: 140%;
   letter-spacing: 0.02em;
   width: 610px;
-  height: 44px;
-  margin-left: 100px;
+  margin: 0 0 24px;
+}
+
+.primera_p p {
+  margin: 0;
 }
 
 .destinos {
   display: flex;
   gap: 20px;
-  margin: 0 auto;
-  padding: 0 100px;
+  margin: 0;
+  padding: 0;
 }
 
 .destinos img {
@@ -190,19 +297,17 @@ nav {
 
 /* Sección 2: Get inspiration */
 .segundo_h1 {
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 600;
   font-size: 28px;
   line-height: 100%;
-  margin: 40px 0 24px 100px;
+  margin: 40px 0 24px;
 }
 
-/* Nota: Esta clase también la usas más abajo en Popular Hotels */
 .destinos_2 {
   display: flex;
   gap: 20px;
-  margin: 0 auto;
-  padding: 0 100px;
+  margin: 0;
+  padding: 0;
 }
 
 .destinos_2 img {
@@ -212,56 +317,47 @@ nav {
   object-fit: cover;
 }
 
-/* Sección 3: Popular hotels */
+/* Sección 3: Popular hotels (4 imágenes: 4 x 295 + 3 x 20 = 1240px) */
 .tercer_h1 {
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 600;
   font-size: 28px;
   line-height: 100%;
-  max-width: 1240px;
-  margin: 60px 0 24px 100px;
-  padding: 0;
+  margin: 60px 0 24px;
 }
 
-/* Banner Playa y Textos Finales */
+.destinos_2.hoteles img {
+  width: 295px;
+  height: 220px;
+}
+
+/* Banner playa y textos finales */
 .playa {
-  width: 1240px;
+  display: block;
+  width: 100%;
   height: 280px;
-  display: flex;
-  margin-left: 100px;
-  transform: rotate(0deg);
-  opacity: 1;
+  margin: 60px 0 0;
+  border-radius: 10px;
+  object-fit: cover;
 }
 
 .cuarto_h1 {
   width: 820px;
-  height: 32px;
-  margin-left: 310px;
-  font-family: "SF Pro Display", sans-serif;
+  margin: 40px auto 8px;
   font-weight: 600;
-  font-style: normal;
   font-size: 28px;
   line-height: 140%;
-  letter-spacing: 0;
   text-align: center;
-  transform: rotate(0deg);
-  opacity: 1;
 }
 
 .discover {
   width: 820px;
-  height: 22px;
-  margin-left: 310px;
+  margin: 0 auto;
   color: #2f80ed;
-  font-family: "SF Pro Display", sans-serif;
   font-weight: 400;
-  font-style: normal;
   font-size: 16px;
   line-height: 140%;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
-  transform: rotate(0deg);
-  opacity: 1;
 }
 
 /* =========================================
@@ -269,29 +365,10 @@ nav {
    ========================================= */
 .footer_1 {
   width: 225px;
-  height: 70px;
-  margin-left: 100px;
-  top: 2630px;
-  left: 100px;
-  opacity: 1;
+  margin: 60px 0 40px;
 }
 
 .avion_2 {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 500;
-  font-size: 18px;
-  letter-spacing: 0.02em;
-  color: #1f2937;
-}
-
-/* =========================================
-   5. CLASES SIN USAR EN EL HTML ACTUAL
-   ========================================= */
-.movil {
-  width: 719.71px;
-  height: 515.6px;
-  top: 1946px;
-  left: 551px;
+  width: 20px;
+  height: 20px;
 }
