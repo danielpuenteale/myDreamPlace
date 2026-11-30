@@ -31,8 +31,8 @@ nav {
 }
 
 .imgAvion_mdp img {
-  width: 20px;
-  height: 20px;
+  width: 25px;
+  height: 25px;
 }
 
 .imgAvion_mdp p {
@@ -55,10 +55,6 @@ nav {
 .ul_nav li {
   font-size: 15px;
   color: #4b5563;
-}
-
-.ul_nav li:hover {
-  color: #2d7ff0;
 }
 
 .botones {
@@ -419,30 +415,105 @@ nav {
 
 .cuarto_h1 {
   width: 820px;
-  margin: 40px auto 8px;
+  margin: 80px auto 12px;
   font-weight: 600;
   font-size: 28px;
   line-height: 140%;
   text-align: center;
+  color: #181818;
 }
 
 .discover {
+  display: block;
   width: 820px;
-  margin: 0 auto;
+  margin: 0 auto 80px;
   color: #2f80ed;
   font-weight: 400;
   font-size: 16px;
   line-height: 140%;
   letter-spacing: 0.02em;
   text-align: center;
+  text-decoration: none;
 }
 
-.footer_1 {
+.discover:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  width: 100%;
+}
+
+.footer_contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 60px;
+}
+
+.footer_col_logo {
   width: 225px;
-  margin: 60px 0 40px;
 }
 
-.avion_2 {
-  width: 20px;
-  height: 20px;
+.footer_desc {
+  margin: 12px 0 0 28px;
+  font-size: 14px;
+  line-height: 140%;
+  color: #4f4f4f;
+}
+
+.footer_col h4 {
+  margin: 0 0 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #181818;
+}
+
+.footer_col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer_col ul li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #4f4f4f;
+}
+
+.footer_col ul li a.link_azul {
+  color: #2f80ed;
+}
+
+.footer_bottom {
+  background-color: #ebebeb;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0 -100px;
+  padding: 0 100px;
+}
+
+.footer_bottom p {
+  margin: 0;
+  font-size: 14px;
+  color: #4f4f4f;
+}
+
+.footer_bottom {
+  background-color: #ebebeb;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 calc((100vw - 1240px) / 2);
 }
