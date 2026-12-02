@@ -9,12 +9,12 @@
   <body>
     <header>
       <nav>
-        <div class="imgAvion_mdp">
+        <div class="logo">
           <img src="images/avion.png" alt="avion" />
           <p>my Dream Place</p>
         </div>
 
-        <ul class="ul_nav">
+        <ul class="menu">
           <li>Home</li>
           <li>Discover</li>
           <li>Activities</li>
@@ -22,22 +22,18 @@
           <li>Contact</li>
         </ul>
 
-        <div class="botones">
-          <a href="./register.html" class="register">Register</a>
-          <a href="./signin.html" class="signin">Sign In</a>
+        <div class="header-buttons">
+          <a href="./register.html" class="btn-registro">Register</a>
+          <a href="./signin.html" class="btn-sesion">Sign In</a>
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="hero">
-        <img
-          src="images/grande.png"
-          class="img_grande_main"
-          alt="foto_grande"
-        />
+      <section class="portada">
+        <img src="images/grande.png" class="imagen-portada" alt="foto_grande" />
 
-        <div class="hero_texto">
+        <div class="texto-portada">
           <h1>Enjoy Your Dream Vacation</h1>
           <p>
             Plan and book our perfect trip with expert advice, travel tips,
@@ -46,48 +42,44 @@
         </div>
 
         <form class="buscador">
-          <label class="campo campo_destino">
+          <label class="campo campo-destino">
             <img src="images/localitation.png" alt="localitation" />
-            <input type="text" placeholder="Where are you going?" />
+            <input type="text" placeholder="Where are you going?" readonly />
           </label>
 
-          <label class="campo campo_fecha">
+          <label class="campo campo-fecha">
             <img src="images/calendario.png" alt="calendario" />
-            <input type="text" placeholder="Check in date" />
+            <input type="text" placeholder="Check in date" readonly />
           </label>
 
-          <label class="campo campo_fecha">
+          <label class="campo campo-fecha">
             <img src="images/calendario.png" alt="calendario" />
-            <input type="text" placeholder="Check out date" />
+            <input type="text" placeholder="Check out date" readonly />
           </label>
 
-          <label class="campo campo_guests">
+          <label class="campo campo-huespedes">
             <img src="images/user.png" alt="user" />
-            <input type="text" placeholder="Guests" />
+            <input type="text" placeholder="Guests" readonly />
           </label>
 
-          <button type="submit" class="btn_search">Search</button>
+          <button type="submit" class="btn-buscar">Search</button>
         </form>
       </section>
 
-      <div class="fondoCovid">
-        <div class="dentro_fondoCovid">
-          <img src="images/advertencia.png" class="covid" alt="advertencia" />
-          <p>
-            Check the latest COVID-19 restrictions before you travel. Learn more
-          </p>
-        </div>
-      </div>
-
-      <h1 class="primer_h1">Enjoy your dream vacation</h1>
-      <div class="primera_p">
+      <div class="aviso-covid">
+        <img src="images/advertencia.png" alt="advertencia" />
         <p>
-          Plan and book our perfect trip with expert advice, travel tips,
-          destination information and inspiration from us
+          Check the latest COVID-19 restrictions before you travel. Learn more
         </p>
       </div>
 
-      <div class="destinos">
+      <h1 class="titulo-seccion">Enjoy your dream vacation</h1>
+      <p class="subtitulo-seccion">
+        Plan and book our perfect trip with expert advice, travel tips,
+        destination information and inspiration from us
+      </p>
+
+      <div class="galeria">
         <div class="tarjeta">
           <img src="images/australia.png" alt="australia" />
           <h3>Australia</h3>
@@ -113,12 +105,12 @@
         </div>
       </div>
 
-      <h1 class="segundo_h1">Get inspiration for your next trip</h1>
+      <h1 class="titulo-inspiracion">Get inspiration for your next trip</h1>
 
-      <div class="destinos_2">
-        <div class="tarjeta_2">
+      <div class="galeria-inspiracion">
+        <div class="tarjeta-superpuesta">
           <img src="images/sydeny.png" alt="Sydney" />
-          <div class="texto_encima">
+          <div class="texto-superpuesto">
             <h3>Sydeny’s 10 most fashionable 5 star hotels</h3>
             <p>
               Browse the fastest growing tourism sector in the heart of
@@ -127,12 +119,12 @@
           </div>
         </div>
 
-        <div class="tarjeta_2">
+        <div class="tarjeta-superpuesta">
           <img
             src="images/top_cities.png"
             alt="Top cities for vegan travellers"
           />
-          <div class="texto_encima">
+          <div class="texto-superpuesto">
             <h3>Top cities for Vegan Travellers</h3>
             <p>
               Top sites where you do not have to worry about being a vegan. Our
@@ -141,12 +133,12 @@
           </div>
         </div>
 
-        <div class="tarjeta_2">
+        <div class="tarjeta-superpuesta">
           <img
             src="images/top_destinations.png"
             alt="Top destinations during covid"
           />
-          <div class="texto_encima">
+          <div class="texto-superpuesto">
             <h3>World’s top destinations during and post covid timeline</h3>
             <p>
               Pandemic is still intact and will be here for a longer time.
@@ -156,9 +148,9 @@
         </div>
       </div>
 
-      <h1 class="tercer_h1">Popular hotels</h1>
+      <h1 class="titulo-hoteles">Popular hotels</h1>
 
-      <div class="destinos hoteles">
+      <div class="galeria hoteles">
         <div class="tarjeta">
           <img src="images/lakeside.png" alt="lakeside" />
           <h3>Lakeside Motel Warefront</h3>
@@ -184,32 +176,32 @@
         </div>
       </div>
 
-      <div class="banner_playa">
-        <img src="images/playa.png" class="playa" alt="playa" />
-        <div class="texto_playa">
+      <div class="banner-app">
+        <img src="images/playa.png" class="imagen-playa" alt="playa" />
+        <div class="contenido-banner">
           <h2>
             Download the mobile application for bonus coupons and travel codes
           </h2>
-          <a class="btn_app">Download mobile app</a>
-          <img src="images/movil.png" class="movil" alt="movil" />
+          <a class="btn-app">Download mobile app</a>
+          <img src="images/movil.png" class="imagen-movil" alt="movil" />
         </div>
       </div>
 
-      <h1 class="cuarto_h1">Explore the world with My Dream place</h1>
-      <a class="discover">Discover new places and experiences</a>
+      <h1 class="titulo-final">Explore the world with My Dream place</h1>
+      <a class="enlace-descubrir">Discover new places and experiences</a>
     </main>
 
     <footer>
-      <div class="footer_contenido">
-        <div class="footer_col_logo">
-          <div class="imgAvion_mdp">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="logo">
             <img src="images/avion.png" alt="avion" />
             <p>my Dream Place</p>
           </div>
-          <p class="footer_desc">Your next goto companion for travel</p>
+          <p class="footer-descripcion">Your next goto companion for travel</p>
         </div>
 
-        <div class="footer_col">
+        <div class="footer-columna">
           <h4>Company</h4>
           <ul>
             <li><a>About</a></li>
@@ -220,7 +212,7 @@
           </ul>
         </div>
 
-        <div class="footer_col">
+        <div class="footer-columna">
           <h4>Explore</h4>
           <ul>
             <li><a>Australia</a></li>
@@ -229,11 +221,11 @@
             <li><a>Greece</a></li>
             <li><a>Maldives</a></li>
             <li><a>Singapore</a></li>
-            <li><a class="link_azul">See more</a></li>
+            <li><a class="enlace-azul">See more</a></li>
           </ul>
         </div>
 
-        <div class="footer_col">
+        <div class="footer-columna">
           <h4>Terms and Policies</h4>
           <ul>
             <li><a>Privacy Policy</a></li>
@@ -243,7 +235,7 @@
           </ul>
         </div>
 
-        <div class="footer_col">
+        <div class="footer-columna">
           <h4>Help</h4>
           <ul>
             <li><a>Support</a></li>
@@ -255,8 +247,8 @@
         </div>
       </div>
 
-      <div class="footer_bottom">
-        <p class="pfooter">© my Dream Place 2022</p>
+      <div class="footer-bottom">
+        <p>© my Dream Place 2022</p>
       </div>
     </footer>
   </body>

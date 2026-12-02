@@ -11,18 +11,15 @@ body {
   padding: 0 100px;
 }
 
-
 /* HEADER */
-
-nav {
+header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
   height: 68px;
 }
 
-.imgAvion_mdp {
+.logo {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -32,90 +29,69 @@ nav {
   color: #1f2937;
 }
 
-.imgAvion_mdp img {
+.logo img {
   width: 25px;
   height: 25px;
 }
 
-.imgAvion_mdp p {
+.logo p {
   margin: 0;
-  line-height: 100%;
 }
 
-.ul_nav {
+.menu {
   display: flex;
-  align-items: center;
   gap: 48px;
   list-style: none;
   margin: 0;
   padding: 0;
-}
-
-.ul_nav li {
   font-size: 15px;
   color: #4b5563;
 }
 
-.botones {
+.header-buttons {
   display: flex;
-  align-items: center;
   gap: 10px;
 }
 
-.register,
-.signin {
+.btn-registro,
+.btn-sesion {
   display: flex;
   align-items: center;
   justify-content: center;
   height: 40px;
-  padding: 10px 18px;
   border-radius: 6px;
   font-size: 14px;
-  cursor: pointer;
   text-decoration: none;
 }
 
-.register {
+.btn-registro {
   width: 92px;
   background-color: #fff;
   color: #2d7ff0;
   border: 1px solid #2d7ff0;
 }
 
-.signin {
+.btn-sesion {
   width: 82px;
   background-color: #2d7ff0;
   color: #fff;
-  border: none;
 }
 
-
 /* MAIN */
-
-.hero {
+main .portada {
   position: relative;
-  width: 100%;
   height: 500px;
   margin-top: 12px;
 }
 
-.img_grande_main {
+.imagen-portada {
   width: 100%;
   height: 100%;
   border-radius: 10px;
   object-fit: cover;
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 10px;
-  background: rgba(0, 0, 0, 0.2);
-  pointer-events: none;
-}
-
-.hero_texto {
+.texto-portada {
   position: absolute;
   top: 190px;
   left: 50%;
@@ -125,14 +101,14 @@ nav {
   color: #fff;
 }
 
-.hero_texto h1 {
+.texto-portada h1 {
   margin: 0 0 24px;
   font-weight: 600;
   font-size: 32px;
   line-height: 120%;
 }
 
-.hero_texto p {
+.texto-portada p {
   margin: 0;
   font-size: 18px;
   line-height: 145%;
@@ -162,18 +138,19 @@ nav {
   padding: 0 14px;
   background: #f0f0f0;
   border-radius: 6px;
-  cursor: text;
+  pointer-events: none;
+  user-select: none;
 }
 
-.campo_destino {
+.campo-destino {
   width: 266px;
 }
 
-.campo_fecha {
+.campo-fecha {
   width: 173px;
 }
 
-.campo_guests {
+.campo-huespedes {
   width: 215px;
 }
 
@@ -187,7 +164,7 @@ nav {
   color: #1f2937;
 }
 
-.btn_search {
+.btn-buscar {
   flex: 1;
   height: 44px;
   border: none;
@@ -200,51 +177,40 @@ nav {
   cursor: pointer;
 }
 
-.btn_search:hover {
+.btn-buscar:hover {
   background: #1f6bd6;
 }
 
-.fondoCovid {
+.aviso-covid {
   background-color: #fcefca;
   height: 72px;
-  width: 100%;
   margin: 82px 0 50px;
-  display: flex;
-  align-items: center;
-  border-radius: 8px;
-}
-
-.dentro_fondoCovid {
+  padding-left: 24px;
   display: flex;
   align-items: center;
   gap: 19px;
-  margin-left: 24px;
+  border-radius: 8px;
 }
 
-.dentro_fondoCovid p {
+.aviso-covid p {
   margin: 0;
 }
 
-.primer_h1 {
+.titulo-seccion {
   font-weight: 600;
   font-size: 28px;
-  line-height: 100%;
   margin: 0 0 16px;
 }
 
-.primera_p {
+.subtitulo-seccion {
   font-size: 16px;
   line-height: 140%;
   letter-spacing: 0.02em;
   width: 610px;
-  margin-bottom: 24px;
+  margin: 0 0 24px;
 }
 
-.primera_p p {
-  margin: 0;
-}
-
-.destinos {
+.galeria {
   display: flex;
   gap: 20px;
 }
@@ -253,7 +219,7 @@ nav {
   width: 295px;
 }
 
-.destinos img {
+.galeria img {
   width: 100%;
   height: 220px;
   border-radius: 8px;
@@ -273,19 +239,18 @@ nav {
   color: #4f4f4f;
 }
 
-.segundo_h1 {
+.titulo-inspiracion {
   font-weight: 600;
   font-size: 28px;
-  line-height: 100%;
   margin: 40px 0 24px;
 }
 
-.destinos_2 {
+.galeria-inspiracion {
   display: flex;
   gap: 20px;
 }
 
-.tarjeta_2 {
+.tarjeta-superpuesta {
   position: relative;
   width: 400px;
   height: 280px;
@@ -293,13 +258,13 @@ nav {
   overflow: hidden;
 }
 
-.destinos_2 img {
+.tarjeta-superpuesta img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.texto_encima {
+.texto-superpuesto {
   position: absolute;
   bottom: 0;
   left: 0;
@@ -309,49 +274,45 @@ nav {
   color: #fff;
 }
 
-.texto_encima h3 {
+.texto-superpuesto h3 {
   font-size: 20px;
   font-weight: 600;
   margin: 0 0 8px;
   line-height: 1.3;
 }
 
-.texto_encima p {
+.texto-superpuesto p {
   font-size: 14px;
   margin: 0;
   line-height: 1.4;
   color: #e5e5e5;
 }
 
-.tercer_h1 {
+.titulo-hoteles {
   font-weight: 600;
   font-size: 28px;
-  line-height: 100%;
   margin: 60px 0 24px;
 }
 
-.destinos.hoteles img {
+.galeria.hoteles img {
   height: 300px;
 }
 
-.banner_playa {
+.banner-app {
   position: relative;
-  width: 100%;
   height: 280px;
   margin-top: 60px;
   border-radius: 10px;
   overflow: hidden;
 }
 
-.playa {
-  display: block;
+.imagen-playa {
   width: 100%;
   height: 100%;
-  border-radius: 10px;
   object-fit: cover;
 }
 
-.texto_playa {
+.contenido-banner {
   position: absolute;
   top: 50%;
   left: 70px;
@@ -360,39 +321,38 @@ nav {
   color: #fff;
 }
 
-.texto_playa h2 {
+.contenido-banner h2 {
   font-size: 25px;
   font-weight: 600;
   line-height: 1.4;
   margin: 0 0 24px;
 }
 
-.btn_app {
+.btn-app {
   display: inline-block;
   padding: 12px 24px;
   background-color: #2f80ed;
   color: #fff;
-  text-decoration: none;
   border-radius: 6px;
   font-size: 15px;
   font-weight: 500;
+  cursor: pointer;
 }
 
-.btn_app:hover {
+.btn-app:hover {
   background-color: #1f6bd6;
 }
 
-.movil {
+.imagen-movil {
   position: absolute;
   width: 800px;
   height: 516px;
   top: -190px;
   left: 380px;
   object-fit: contain;
-  z-index: 2;
 }
 
-.cuarto_h1 {
+.titulo-final {
   width: 820px;
   margin: 80px auto 12px;
   font-weight: 600;
@@ -402,7 +362,7 @@ nav {
   color: #181818;
 }
 
-.discover {
+.enlace-descubrir {
   display: block;
   width: 820px;
   margin: 0 auto 80px;
@@ -411,61 +371,50 @@ nav {
   line-height: 140%;
   letter-spacing: 0.02em;
   text-align: center;
-  text-decoration: none;
+  cursor: pointer;
 }
-
 
 /* FOOTER */
-
-footer {
-  width: 100%;
-}
-
-.footer_contenido {
+footer .footer-content {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
   padding-bottom: 60px;
 }
 
-.footer_col_logo {
+.footer-logo {
   width: 225px;
 }
 
-.footer_desc {
+.footer-descripcion {
   margin: 12px 0 0 28px;
   font-size: 14px;
   line-height: 140%;
   color: #4f4f4f;
 }
 
-.footer_col h4 {
+.footer-columna h4 {
   margin: 0 0 20px;
   font-size: 16px;
   font-weight: 600;
   color: #181818;
 }
 
-.footer_col ul {
+.footer-columna ul {
   list-style: none;
   margin: 0;
   padding: 0;
   display: flex;
   flex-direction: column;
   gap: 12px;
-}
-
-.footer_col ul li a {
-  text-decoration: none;
   font-size: 14px;
   color: #4f4f4f;
 }
 
-.footer_col ul li a.link_azul {
+.enlace-azul {
   color: #2f80ed;
 }
 
-.footer_bottom {
+.footer-bottom {
   background-color: #ebebeb;
   height: 40px;
   display: flex;
@@ -476,10 +425,10 @@ footer {
   left: 50%;
   transform: translateX(-50%);
   padding: 0 100px;
-}
-
-.footer_bottom p {
-  margin: 0;
   font-size: 14px;
   color: #4f4f4f;
+}
+
+.footer-bottom p {
+  margin: 0;
 }
