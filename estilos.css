@@ -197,10 +197,6 @@ nav {
   color: #1f2937;
 }
 
-.campo input::placeholder {
-  color: #4b5563;
-}
-
 .btn_search {
   flex: 1;
   height: 44px;
@@ -211,7 +207,6 @@ nav {
   font-family: inherit;
   font-size: 15px;
   font-weight: 500;
-  cursor: pointer;
 }
 
 .btn_search:hover {
@@ -409,7 +404,6 @@ nav {
   left: 380px;
   object-fit: contain;
   opacity: 1;
-  mix-blend-mode: normal;
   z-index: 2;
 }
 
@@ -434,10 +428,6 @@ nav {
   letter-spacing: 0.02em;
   text-align: center;
   text-decoration: none;
-}
-
-.discover:hover {
-  text-decoration: underline;
 }
 
 /* FOOTER */
@@ -489,6 +479,10 @@ footer {
   color: #2f80ed;
 }
 
+.link_azul {
+  color: #2f80ed;
+}
+
 .footer_bottom {
   background-color: #ebebeb;
   height: 40px;
@@ -515,5 +509,4 @@ footer {
   position: relative;
   left: 50%;
   transform: translateX(-50%);
-  padding: 0 calc((100vw - 1240px) / 2);
 }
