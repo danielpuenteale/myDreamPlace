@@ -6,7 +6,7 @@
 body {
   background-color: #fff;
   font-family: "SF Pro Display", "Inter", sans-serif;
-  max-width: 1440px; 
+  max-width: 1440px;
   margin: 0 auto;
   padding: 0 100px;
   overflow-x: hidden;
@@ -410,6 +410,9 @@ footer .footer-content {
   color: #4f4f4f;
 }
 
+.col_explore {
+  margin-left: 90px;
+}
 .enlace-azul {
   color: #2f80ed;
 }
